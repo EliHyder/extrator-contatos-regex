@@ -1,0 +1,16 @@
+João Silva — joao.silva@example.com
+ — Tel (falso): +55 (99) 99999-0000
+Mariana Costa — mariana.costa@example.org
+ — Cel (falso): +55 (21) 5555-0101
+Carlos Pereira — carlos.pereira@example.net
+ — Fone (falso): (00) 0000-0000 Ramal 123
+Ana Oliveira — ana.oliveira@example.com
+ — WhatsApp (falso): +1 (55) 5555-0102
+Lucas Fernandes — lucasf@example.org
+ — Contato (falso): +44 (20) 5555-0103
+Sofia Ramos — sofia.ramos@example.net
+ — Telefone (falso): +33 (01) 5555-0104
+Bruno Almeida — bruno.almeida@example.com
+ — Celular (falso): +55 (11) 55555-0105
+Marina Lopes — marina.lopes@example.org
+ — Tel/Fax (falso): +55 (31) 5555-0106
